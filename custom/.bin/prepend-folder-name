@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+set -e
+
+if [ "$#" -ne 1 ]
+then
+    echo "prepend-folder-name: Renames files by prepending the folder name"
+    echo
+    echo "Usage:"
+    echo "    prepend-folder-name <dir>"
+    exit 1
+fi
+
+cd "$1"
+
+dir="$(basename "$1")"
+
+find . -maxdepth 1 -type f | while read -r filepath
+do
+    mv "$filepath" "$(dirname "$filepath")/${dir}-$(basename "$filepath")"
+done
