@@ -18,6 +18,9 @@ vim.o.relativenumber = false
 -- Enable mouse mode
 vim.o.mouse = "a"
 
+-- Use OSC52 clipboard
+vim.g.clipboard = "osc52"
+
 -- Enable break indent (wrapped lines are equally indented as their origin)
 vim.o.breakindent = true
 

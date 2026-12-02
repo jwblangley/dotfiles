@@ -7,6 +7,7 @@ CASE_SENSITIVE="true"
 HIST_STAMPS="yyyy-mm-dd"
 HISTSIZE=50000
 SAVEHIST=50000
+ZSH_CLIPBOARD_OSC52="always"
 
 plugins=(
   zoxide
