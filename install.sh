@@ -58,6 +58,7 @@ test -d "${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/plugins/fzf-tab" ||  git clone h
 stow custom
 
 stow --no-folding zsh
+stow ghostty
 stow nvim
 stow git
 stow ripgrep
