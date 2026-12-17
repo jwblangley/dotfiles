@@ -36,3 +36,9 @@
 [maintenance]
     auto = true
     strategy = incremental
+[rebase]
+	autoStash = true
+[fetch]
+	prune = true
+[commit]
+	verbose = true
