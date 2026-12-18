@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+
+function to-iec() {
+    numfmt --to iec "$@"
+}
+
+function from-iec() {
+    numfmt --from iec "$@"
+}
+
+function to-si() {
+    numfmt --to si "$@"
+}
+
+function from-si() {
+    numfmt --from si "$@"
+}
+
+
+cmd="$(basename "$0")"
+
+if declare -F "$cmd" >/dev/null
+then
+    "$cmd" "$@"
+else
+    echo "Usage: invoke as one of $(compgen -A function | xargs)"
+    exit 1
+fi
