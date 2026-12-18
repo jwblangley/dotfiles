@@ -56,7 +56,7 @@ vim.keymap.set("n", "<leader>ch", function()
         target = current:gsub("%.h$", ".cpp")
     end
     if target == current then
-        vim.notify("File is not .cpp or .h", vim.logl.levels.WARN)
+        vim.notify("File is not .cpp or .h", vim.log.levels.WARN)
         return
     end
     vim.cmd("edit " .. target)
