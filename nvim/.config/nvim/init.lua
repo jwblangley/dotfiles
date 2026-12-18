@@ -15,6 +15,9 @@ vim.o.timeoutlen = 750
 vim.o.number = true
 vim.o.relativenumber = false
 
+-- Show up to 2 signs: git signs and/or diagnostics
+vim.o.signcolumn = "auto:2"
+
 -- Enable mouse mode
 vim.o.mouse = "a"
 
