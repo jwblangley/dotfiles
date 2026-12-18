@@ -25,3 +25,13 @@ function from-timestamp() {
 function from-micro-timestamp() {
     now --date "@$(bc <<<"scale=6; $1/1000000")"
 }
+
+cmd="$(basename "$0")"
+
+if declare -F "$cmd" >/dev/null
+then
+    "$cmd" "$@"
+else
+    echo "Usage: invoke as one of $(compgen -A function | xargs)"
+    exit 1
+fi
