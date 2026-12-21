@@ -4,6 +4,7 @@ curl
 dnsutils
 fd-find
 fzf
+ghostty
 git
 git-delta
 htop
